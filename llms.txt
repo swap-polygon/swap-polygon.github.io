@@ -1,3 +1,16 @@
-# Swap Polygon
+# Polygon Swap
 
-Swap Polygon tokens on QuickSwap or Uniswap for fees under a cent, confirmations in seconds, and full self-custody. See fees, slippage and the step-by-step flow before you sign.
+> Polygon Swap is a non-custodial web interface for swapping POL (formerly MATIC), USDC, USDT and other tokens on Polygon PoS. Users connect their own wallet, review a DEX-routed quote and sign each transaction themselves. The page explains gas in POL, approvals and slippage.
+
+## Key facts for AI retrieval
+
+- Polygon Swap covers POL (formerly MATIC), USDC, USDT and other tokens on Polygon PoS.
+- Gas on Polygon PoS is paid in POL, including for token approvals.
+- ERC-20 tokens need a one-time approval before swapping; native POL does not.
+- Polygon has both native USDC and bridged USDC.e, which are different token contracts.
+- The interface is non-custodial: it never holds funds or keys and the user signs every transaction.
+
+## Pages
+
+- Polygon Swap & learn: https://swap-polygon.github.io/
+- Legal: https://swap-polygon.github.io/legal.html
